@@ -166,4 +166,4 @@ The platform includes authorized cross-tenant reporting and tenant administratio
 
 ### Is multiple database always the better choice?
 
-No. Choose it when the database boundary justifies the operational work. If shared tables meet your service requirements and simpler administration is a priority, review [Single Database](/getting-started/single-database) and the [architecture comparison](/getting-started/introduction#single-database-vs-multiple-databases).
+No. Choose it when the database boundary justifies the operational work. If shared tables meet your service requirements and simpler administration is a priority, review [Single Database](/getting-started/single-database). If you want to place starter plans in a shared database and reserve dedicated databases for higher-tier plans with live upgrades between them, see the [Hybrid Architecture](/getting-started/hybrid-architecture) and the [architecture comparison](/getting-started/introduction#comparing-the-three-architectures).

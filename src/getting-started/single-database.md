@@ -128,6 +128,6 @@ No. Sharing a database is a storage decision. Storefront branding, domains, and 
 
 ### Can we move to multiple databases later?
 
-Treat this as a migration project. It requires extracting each tenant's records, preserving relationships, moving files, configuring routing, and validating integrations. Do not assume the two variants can be switched with a setting.
+In the standalone single-database variant, moving requires a separate migration project to extract each tenant's records, preserve relationships, move files, configure routing, and validate integrations. If you want built-in support for starting tenants in a shared database and moving individual stores to dedicated databases without downtime, evaluate the [Hybrid Architecture](/getting-started/hybrid-architecture).
 
-For a side-by-side comparison, return to the [architecture overview](/getting-started/introduction#single-database-vs-multiple-databases).
+For a side-by-side comparison, return to the [architecture overview](/getting-started/introduction#comparing-the-three-architectures).
